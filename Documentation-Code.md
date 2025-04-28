@@ -6,9 +6,9 @@ Replying message
 
 **Kind**: global function
 
-| Param | Type |
-| --- | --- |
-| message | <code>WAWebJS.message</code> |
+| Param | Type | Description |
+| --- | --- | --- |
+| message | <code>WAWebJS.message</code> | See https://docs.wwebjs.dev/Message.html |
 
 # llmchain.js
 ## Constants
