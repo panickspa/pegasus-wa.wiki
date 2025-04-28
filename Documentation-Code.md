@@ -1,4 +1,4 @@
-#main.js
+# main.js
 <a name="reply"></a>
 
 ## reply(message)
@@ -10,7 +10,7 @@ Replying message
 | --- | --- |
 | message | <code>WAWebJS.message</code> |
 
-#llmchain.js
+# llmchain.js
 ## Constants
 
 <dl>
@@ -377,4 +377,4 @@ Transforming API to html
 | natural_response | <code>string</code> | analyze of data |
 | data | <code>string</code> | HTML of data |
 
-#api.js
+# api.js
